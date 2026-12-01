@@ -52,7 +52,6 @@ const Mbti =  (()=> {
     {name:'F',count:0},{name:'T',count:0},{name:'P',count:0},{name:'J',count:0}
   ])
   const handleEdd = () => {
-    window.open('https://link.coupang.com/a/YgGg1')
     navigate('./mbtiResult',{state:{contents:mbtiContents}})
   }
   
@@ -465,24 +464,10 @@ const shareKakao = () => {
                       <div/> <div/>
                     </div>
                     <div className='chatListLayout'>
-                      <div style={{width:220,height:66,position:'relative',overflow:'hidden',margin:'0px 5px 10px 5px'}}>
-                          
-                          <img onClick={()=>handleEdd()} style={{position:'absolute',width:'224px',height:'70px',left:-2,top:-2,}}
-                              src="https://ads-partners.coupang.com/banners/662644?subId=&traceId=V0-301-879dd1202e5c73b2-I662644&w=320&h=100" alt=""/>
-                    
-                      </div>
-
                       <div className='qChatbox' onClick={()=>handleEdd()} >
-                        <div>◀</div> <div>쿠팡 보고 결과 확인하기</div>
+                        <div>◀</div> <div>결과 확인하기</div>
                       </div>
 
-                      <div className='qChatbox'>          
-                        <div>◀</div> <div>* 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.</div>
-                      </div>
-
-                      <div className='qChatbox'>          
-                        <div>◀</div> <div>* 원치 않을 경우 뒤로가기를 눌러주세요.</div>
-                      </div>
                       
                     </div>
                   </div> 
@@ -494,7 +479,7 @@ const shareKakao = () => {
                       <div>+</div> <div>#</div>
                     </div>
                     <div className='answerBox' onClick={()=>handleEdd()}>
-                        쿠팡 보고 결과 확인하기  
+                        결과 확인하기  
                     </div>
                   </div>
 
